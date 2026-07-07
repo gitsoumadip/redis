@@ -27,7 +27,7 @@ Thumbs.db
 .DS_Store
 
 # Agent and temporary configurations
-.agents/
+# .agents/
 .gemini/
 dist/
 build/
